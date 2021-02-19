@@ -1,1 +1,1 @@
-Welcome to the wlkr wiki!
+Welcome to the walküre wiki!
