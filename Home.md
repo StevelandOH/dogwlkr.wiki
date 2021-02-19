@@ -1,1 +1,1 @@
-Welcome to the walkr wiki!
+Welcome to the walk.r wiki!
