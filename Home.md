@@ -1,1 +1,1 @@
-Welcome to the walkür wiki!
+Welcome to the walkur wiki!
