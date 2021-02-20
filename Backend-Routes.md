@@ -19,7 +19,7 @@
 **update a pet** `PATCH /api/pets/:id`\
 **delete a pet** `DELETE /api/pets/:id`
 
-# routes 
+# mapped routes 
 **return routes based on params** `GET /api/routes`\
 **create a route** `POST /api/routes`\
 **return a route** `GET /api/routes/:id`\
