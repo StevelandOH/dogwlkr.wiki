@@ -7,7 +7,7 @@
 **logout** `DELETE /api/session`
 
 # activities
-**return activity based on params** `GET /api/activities`\
+**return activities based on params** `GET /api/activities`\
 **create an activity** `POST /api/activities`\
 **return an activity** `GET /api/activities/:id`\
 **update an activity** `PATCH /api/activities`\
