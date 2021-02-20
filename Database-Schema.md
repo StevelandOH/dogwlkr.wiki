@@ -37,10 +37,16 @@
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
 | id             | integer       | not null, pk     |           
-| imgPath        | varchar       | not null         |              
-| distance       | decimal       | not null         |              
+| mapImgUrl      | varchar       | not null         |  
+| photoUrl       | varchar       |                  | 
+| description    | text          |                  |              
+| distance       | decimal       | not null         |   
+| elevation      | decimal       | not null         | 
+| userId         | integer       | not null, fk     |              
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |     
+
+* `userId` references `Users.id`
 
 # PetActivities
 | **columnName** | **dataTypes** | **constraints**  |
@@ -56,14 +62,3 @@
 * `petId` references `Pets.id`
 * `activityId` references `Activities.id`
 
-# UserRoutes
-| **columnName** | **dataTypes** | **constraints**  |
-| -------------- | ------------- | ---------------- |
-| id             | integer       | not null, pk     |           
-| userId         | integer       | not null, fk     |              
-| routeId        | integer       | not null, fk     |            
-| createdAt      | datetime      | not null         |   
-| updatedAt      | datetime      | not null         |   
-
-* `userId` references `Users.id`
-* `routeId` references `Routes.id`
