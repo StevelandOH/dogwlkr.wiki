@@ -1,5 +1,5 @@
 # users
-**return the current user information** `GET /api/users`\
+**return the current user's information** `GET /api/users`\
 **signup** `POST /api/users`
 
 # session
