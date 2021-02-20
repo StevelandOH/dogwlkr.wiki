@@ -6,8 +6,7 @@
 ## 2. Hosting on Heroku
 
 ## 3. Creating Routes
-* Logged in users can create a route using GoogleMaps API
-* Logged in users can save created routes
+* Logged in users can create and save routes using GoogleMaps API
 
 ## 4. Pet Profiles
 * Adequate styling
