@@ -23,5 +23,6 @@
 **return routes based on params** `GET /api/routes`\
 **create a route** `POST /api/routes`\
 **return a route** `GET /api/routes/:id`\
+**update a route** `PATCH /api/routes/:id`\
 **delete a route** `DELETE /api/routes/:id`
 
