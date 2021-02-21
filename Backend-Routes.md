@@ -9,7 +9,7 @@
 # activities
 **return activities based on params** `GET /api/activities`\
 **create an activity** `POST /api/activities`\
-**return an activity** `GET /api/activities/:id`\
+
 **update an activity** `PATCH /api/activities`\
 **delete an activity** `DELETE /api/activities/:id`
 
