@@ -24,7 +24,8 @@
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
 | id             | integer       | not null, pk     |           
-| type           | varchar       | not null         |              
+| type           | varchar       | not null         |  
+| petName        | varchar       | not null         |              
 | activityDate   | date          | not null         |            
 | activityTime   | time          | not null         |    
 | distance       | decimal       |                  | 
