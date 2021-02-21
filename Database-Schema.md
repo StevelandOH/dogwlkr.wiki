@@ -1,7 +1,8 @@
 # Users
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
-| id             | integer       | not null, pk     |           
+| id             | integer       | not null, pk     | 
+| imgUrl         | varchar       |                  |          
 | username       | varchar       | not null, unique |              
 | email          | varchar       | not null, unique |            
 | hashedPassword | bytea         | not null         |    
@@ -36,7 +37,8 @@
 # Routes
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
-| id             | integer       | not null, pk     |           
+| id             | integer       | not null, pk     | 
+| title          | varchar       | not null          
 | mapImgUrl      | varchar       | not null         |  
 | photoUrl       | varchar       |                  | 
 | description    | text          |                  |              
