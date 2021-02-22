@@ -8,8 +8,7 @@
 | hashedPassword | bytea         | not null         |    
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         | 
-
-* `Users.id` hasMany `Routes` 
+ 
 * `Users.id` hasMany `Pets` 
 
 # Pets
@@ -24,13 +23,15 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |   
 
+* `Pet.id` hasMany `Routes`
+* `Pet.id` hasMany `Activities`
 * `userId` belongsTo (_references_) `Users.id`
 
 # Activities
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
 | id             | integer       | not null, pk     | 
-| petName        | varchar       | not null         |          
+| petid          | integer       | not null, fk     |          
 | type           | varchar       | not null         |               
 | activityDate   | date          | not null         |            
 | activityTime   | time          | not null         |    
@@ -41,20 +42,22 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |  
 
+* `petId` belongsTo (_references_) `Pets.id`
+
 # Routes
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
 | id             | integer       | not null, pk     | 
-| title          | varchar       | not null          
+| petId          | integer       | not null, fk     |
+| title          | varchar       | not null         | 
 | mapImgUrl      | varchar       | not null         |  
 | photoUrl       | varchar       |                  | 
 | description    | text          |                  |              
 | distance       | decimal       | not null         |   
-| elevation      | decimal       | not null         | 
-| userId         | integer       | not null, fk     |              
+| elevation      | decimal       | not null         |              
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |     
 
-* `userId` belongsTo (_references_) `Users.id`
+* `petId` belongsTo (_references_) `Pets.id`
 
 
