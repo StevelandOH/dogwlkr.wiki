@@ -48,7 +48,7 @@
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
 | id             | integer       | not null, pk     | 
-| petId          | integer       | not null, fk     |
+| userId         | integer       | not null, fk     |
 | title          | varchar       | not null         | 
 | mapImgUrl      | varchar       | not null         |  
 | photoUrl       | varchar       |                  | 
@@ -58,6 +58,6 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |     
 
-* `petId` belongsTo (_references_) `Pets.id`
+* `userId` belongsTo (_references_) `Users.id`
 
 
