@@ -31,15 +31,14 @@
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
 | id             | integer       | not null, pk     |           
-| type           | varchar       | not null         |  
-| petName        | varchar       | not null         |              
+| type           | varchar       | not null         |               
 | activityDate   | date          | not null         |            
 | activityTime   | time          | not null         |    
 | distance       | decimal       |                  | 
 | trainingFocus  | varchar       |                  | 
 | duration       | int           |                  | 
 | notes          | text          |                  | 
-| petId          | integer       | not null, fk
+| petId          | integer       | not null, fk     |
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |  
 
