@@ -7,7 +7,10 @@
 | email          | varchar       | not null, unique |            
 | hashedPassword | bytea         | not null         |    
 | createdAt      | datetime      | not null         |   
-| updatedAt      | datetime      | not null         |  
+| updatedAt      | datetime      | not null         | 
+
+* `Users.id` hasMany `Routes` 
+* `Users.id` hasMany `Pets` 
 
 # Pets
 | **columnName** | **dataTypes** | **constraints**  |
@@ -17,8 +20,12 @@
 | imgPath        | varchar       |                  |            
 | breed          | varchar       |                  |    
 | birthday       | varchar       |                  | 
+| userId         | integer       | not null, fk
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |   
+
+* `userId` belongsTo `Users.id`
+* `Pets.id` hasMany `Activities` 
 
 # Activities
 | **columnName** | **dataTypes** | **constraints**  |
@@ -32,8 +39,11 @@
 | trainingFocus  | varchar       |                  | 
 | duration       | int           |                  | 
 | notes          | text          |                  | 
+| petId          | integer       | not null, fk
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |  
+
+* `petId` belongsTo `Pets.id`
 
 # Routes
 | **columnName** | **dataTypes** | **constraints**  |
@@ -49,19 +59,7 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |     
 
-* `userId` references `Users.id`
-
-# PetActivities
-| **columnName** | **dataTypes** | **constraints**  |
-| -------------- | ------------- | ---------------- |
-| id             | integer       | not null, pk     |           
-| userId         | integer       | not null, fk     |              
-| petId          | integer       | not null, fk     |            
-| activityId     | integer       | fk               |    
-| createdAt      | datetime      | not null         |   
-| updatedAt      | datetime      | not null         |   
+* `userId` belongsTo `Users.id`
 
 * `userId` references `Users.id`
-* `petId` references `Pets.id`
-* `activityId` references `Activities.id`
 
