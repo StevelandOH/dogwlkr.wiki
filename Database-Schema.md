@@ -9,8 +9,8 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         | 
 
-* `Users.id` hasMany `Routes` 
-* `Users.id` hasMany `Pets` 
+* _reference_ `Users.id` hasMany `Routes` 
+* _reference_ `Users.id` hasMany `Pets` 
 
 # Pets
 | **columnName** | **dataTypes** | **constraints**  |
@@ -24,8 +24,8 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |   
 
-* `userId` belongsTo `Users.id`
-* `Pets.id` hasMany `Activities` 
+* _reference_ `userId` belongsTo `Users.id`
+* _reference_ `Pets.id` hasMany `Activities` 
 
 # Activities
 | **columnName** | **dataTypes** | **constraints**  |
@@ -43,7 +43,7 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |  
 
-* `petId` belongsTo `Pets.id`
+* _reference_ `petId` belongsTo `Pets.id`
 
 # Routes
 | **columnName** | **dataTypes** | **constraints**  |
@@ -59,7 +59,6 @@
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |     
 
-* `userId` belongsTo `Users.id`
+* _reference_ `userId` belongsTo `Users.id`
 
-* `userId` references `Users.id`
 
