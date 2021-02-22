@@ -25,12 +25,12 @@
 | updatedAt      | datetime      | not null         |   
 
 * `userId` belongsTo (_references_) `Users.id`
-* `Pets.id` hasMany `Activities` 
 
 # Activities
 | **columnName** | **dataTypes** | **constraints**  |
 | -------------- | ------------- | ---------------- |
-| id             | integer       | not null, pk     |           
+| id             | integer       | not null, pk     | 
+| petName        | varchar       | not null         |          
 | type           | varchar       | not null         |               
 | activityDate   | date          | not null         |            
 | activityTime   | time          | not null         |    
@@ -38,11 +38,8 @@
 | trainingFocus  | varchar       |                  | 
 | duration       | int           |                  | 
 | notes          | text          |                  | 
-| petId          | integer       | not null, fk     |
 | createdAt      | datetime      | not null         |   
 | updatedAt      | datetime      | not null         |  
-
-* `petId` belongsTo (_references_) `Pets.id`
 
 # Routes
 | **columnName** | **dataTypes** | **constraints**  |
